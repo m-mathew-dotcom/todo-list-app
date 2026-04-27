@@ -1,0 +1,318 @@
+body {
+    background-color: #e9bfc6;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #FFF0F3;
+    padding: 14px 30px;
+}
+
+/* reset bootstrap navbar-brand override */
+.navbar-brand {
+    font-size: unset;
+    font-weight: unset;
+    color: unset !important;
+}
+
+/* animated logo */
+.animated-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 1;
+}
+
+.logo-label {
+    color: #8f6672;
+}
+
+.login-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.login-logo-text {
+    font-size: 2.2rem;   /* smaller text */
+    font-weight: 700;
+    color: #8b5a6b;
+    line-height: 1;
+}
+
+/* icon container */
+.login-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* each line */
+.login-dot {
+    width: 40px;         /* smaller lines */
+    height: 5px;
+    border-radius: 20px;
+    position: relative;
+}
+
+/* left circles */
+.login-dot::before {
+    content: "";
+    width: 10px;         /* smaller circles */
+    height: 10px;
+    border-radius: 50%;
+    position: absolute;
+    left: -18px;
+    top: -2px;
+}
+
+/* top */
+.login-dot1 {
+    background-color: #8b5a6b;
+}
+
+.login-dot1::before {
+    background-color: #8b5a6b;
+}
+
+/* middle */
+.login-dot2 {
+    background-color: #c7aeb7;
+}
+
+.login-dot2::before {
+    background-color: #c7aeb7;
+}
+
+/* bottom */
+.login-dot3 {
+    background-color: #ddd0d5;
+}
+
+.login-dot3::before {
+    background-color: #ddd0d5;
+}
+
+.logo-word-window {
+    height: 1.2em;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: flex-start;
+    position: relative;
+}
+
+.logo-word-track {
+    display: flex;
+    flex-direction: column;
+    animation: wordSlide 6s ease-in-out infinite;
+}
+
+.logo-word {
+    height: 1.2em;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.matcha {
+    color: rgb(126, 144, 56);
+}
+
+.shopping {
+    color: #d8678f;
+}
+
+.webserv {
+    color: #4a6644;
+}
+
+@keyframes wordSlide {
+    0% {
+        transform: translateY(0);
+    }
+    25% {
+        transform: translateY(0);
+    }
+    33% {
+        transform: translateY(-1.2em);
+    }
+    58% {
+        transform: translateY(-1.2em);
+    }
+    66% {
+        transform: translateY(-2.4em);
+    }
+    91% {
+        transform: translateY(-2.4em);
+    }
+    100% {
+        transform: translateY(-3.6em);
+    }
+}
+
+/* NAV LINKS */
+.navbar .nav-link {
+    color: #4a6644 !important;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: #4a6644 !important;
+}
+
+/* PINK STRIPS */
+.top-strip,
+.bottom-strip {
+    height: 55px;
+    background-color: #e7a8b4;
+}
+
+/* MAIN GREEN CARD */
+.main-card {
+    background-color: #c5cda9;
+    border-radius: 28px;
+    padding: 40px;
+    max-width: 1500px;
+    margin: 40px auto;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* PAGE TITLES */
+.page-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #8b5a6b;
+    margin-bottom: 25px;
+}
+
+/* FORM LABELS */
+label {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    margin-top: 14px;
+}
+
+/* INPUTS */
+.form-control {
+    border: none;
+    border-radius: 16px;
+    padding: 14px 18px;
+    font-size: 1.1rem;
+    background: #f8f8f8;
+    box-shadow: none;
+}
+
+/* TABLES */
+table {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+th {
+    font-size: 1.2rem;
+    font-weight: 700;
+    padding: 18px;
+}
+
+td {
+    font-size: 1rem;
+    padding: 16px;
+    vertical-align: middle;
+}
+
+/* PRIMARY BUTTON */
+.btn-primary {
+    background-color: #cd788c;
+    border: none;
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    border-radius: 18px;
+    padding: 12px 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.btn-primary:hover {
+    background-color: #e8b7c4;
+    color: #6b743d;
+}
+
+/* SECONDARY BUTTON */
+.btn-secondary {
+    background-color: #8b9555;
+    border: none;
+    color: white;
+    font-size: 1.4rem;
+    font-weight: 700;
+    border-radius: 18px;
+    padding: 12px 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.btn-secondary:hover {
+    background-color: #748045;
+}
+
+/* DANGER BUTTON */
+.btn-danger {
+    background-color: #c34a4a;
+    border: none;
+    color: white;
+    font-size: 1.4rem;
+    font-weight: 700;
+    border-radius: 18px;
+    padding: 12px 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.btn-danger:hover {
+    background-color: #ab3d3d;
+}
+
+/* VIEW BUTTON */
+.btn-view {
+    background-color: #af5066;
+    border: none;
+    color: white;
+    border-radius: 12px;
+    font-weight: 600;
+    padding: 8px 18px;
+}
+
+.btn-view:hover {
+    background-color: #e8b7c4;
+}
+
+/* EDIT BUTTON */
+.btn-edit {
+    background-color: #4f6a45;
+    border: none;
+    color: white;
+    border-radius: 12px;
+    font-weight: 600;
+    padding: 8px 18px;
+}
+
+.btn-edit:hover {
+    background-color: #3e5536;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #FFF0F3;
+    text-align: center;
+    padding: 24px;
+    font-size: 1.1rem;
+}
